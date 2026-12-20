@@ -1,5 +1,5 @@
 
-# B8A3 - EventHive Database Design & SQL Queries
+# EventHive Database Design & SQL Queries
 
 ## Project Overview
 
@@ -82,7 +82,7 @@ Stores ticket booking information.
 
 ## Viva Video
 
-[Viva Video](PASTE_VIVA_VIDEO_LINK_HERE)
+[Viva Video](https://youtu.be/ZzBu7qnv7VI)
 
 ## Conclusion
 
